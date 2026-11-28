@@ -90,3 +90,4 @@ export function authorizeRoles(...allowedRoles: UserRole[]) {
 }
 
 export const requireOrganizer = authorizeRoles("organizer");
+// ghghj
