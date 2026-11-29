@@ -97,7 +97,7 @@ npm install
 Create a `.env` file in the root directory. Use `.env.example` as a reference and add your own database connection string and JWT secret.
 
 ```env
-PORT=5000
+PORT=8000
 DATABASE_URL=your_database_url
 JWT_SECRET=your_jwt_secret
 JWT_EXPIRES_IN=1d
